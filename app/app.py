@@ -9,9 +9,9 @@ Application : Streamlit Web Application (Decision Support Tool)
 
 Group       : Group P37
 
-Tea1. Venggadanaathan A/L K.Salvam - 1231303562
-2. Pavithira Saravanan - 1211110400
-3. Tharraniah Tamilwanan - 1211111799
+Tea1. Venggadanaathan A/L K.Salvam
+2. Pavithira Saravanan
+3. Tharraniah Tamilwanan
  applicable)
 
 -----------------------------------------------------------
